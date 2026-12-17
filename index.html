@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<meta name="theme-color" content="#0e1a17">
+<title>Joz Luxury Salon &amp; Spa · Price Menu</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500;600&family=Vazirmatn:wght@400;500;700&family=Noto+Sans+Arabic:wght@400;500;700&family=Noto+Naskh+Arabic:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* Palette from the salon: deep olive-teal ground, olive leaf, teal, antique gold, ivory text */
+:root{
+  --bg:#0e1a17; --bg2:#1e2d28; --card:#1a2824; --card-hi:#20312c;
+  --ink:#f3eddc; --muted:#a9b9ac; --gold:#d6b266; --gold-soft:rgba(214,178,102,.24);
+  --olive:#b7c76f; --teal:#8a9690; --teal-deep:#3d4a45;
+  --fd:'Cormorant Garamond','Vazirmatn',Georgia,serif;
+  --fb:'Jost','Vazirmatn',system-ui,sans-serif;
+  color-scheme:dark}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;background:var(--bg)}
+body{margin:0;color:var(--ink);font-family:var(--fb);font-size:16px;line-height:1.45;
+  background:radial-gradient(120% 60% at 50% 0%,var(--bg2) 0%,var(--bg) 62%) no-repeat,var(--bg);min-height:100vh}
+:lang(fa){--far:'Vazirmatn',system-ui,sans-serif}
+:lang(ar){--far:'Noto Sans Arabic','Vazirmatn',system-ui,sans-serif}
+:lang(ur){--far:'Noto Naskh Arabic','Vazirmatn',system-ui,serif}
+:is(:lang(fa),:lang(ar),:lang(ur)) body{font-family:var(--far)}
+button:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+.wrap{max-width:560px;margin:0 auto;padding:16px 16px 48px}
+.langbar{display:flex;justify-content:center}
+.lang{display:flex;border:1px solid var(--gold-soft);border-radius:999px;padding:3px}
+.lang button{border:0;background:none;color:var(--muted);font-family:'Jost','Noto Sans Arabic','Vazirmatn',sans-serif;font-size:14px;font-weight:500;padding:0 12px;min-height:36px;border-radius:999px;cursor:pointer;white-space:nowrap}
+.lang button[aria-pressed="true"]{background:var(--gold);color:#13241f}
+
+/* The one memorable thing: a Moroccan arch holding the wordmark */
+.hero{margin:14px auto 0;max-width:340px;text-align:center;display:grid}
+.hero>*{grid-area:1/1}
+.arch{display:block;width:100%;height:auto}
+.hero-txt{align-self:end;padding-bottom:30px}
+.logo{display:block;margin:0 auto;height:136px;width:auto}
+.brand{margin:0;line-height:0;font-family:var(--fd);font-weight:500;font-size:84px;line-height:.95;letter-spacing:.02em;color:var(--ink)}
+.brand-sub{margin:10px 0 0;font-size:15px;color:var(--gold);letter-spacing:.04em}
+.brand-loc{margin:4px 0 0;font-size:14px;color:var(--muted)}
+.branch{display:block;margin:14px auto 0;width:150px;height:auto}
+
+.draft{margin:18px 0 0;padding:8px 14px;border:1px dashed var(--gold-soft);border-radius:10px;color:var(--muted);font-size:13px;text-align:center}
+
+.lead{display:flex;align-items:center;gap:14px;margin:30px 0 14px;font-family:var(--fd);font-style:italic;font-weight:500;font-size:22px;color:var(--gold)}
+.lead::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--gold-soft),transparent)}
+[dir="rtl"] .lead::after{background:linear-gradient(270deg,var(--gold-soft),transparent)}
+[lang="fa"] .lead,[lang="ar"] .lead,[lang="ur"] .lead{font-family:var(--far);font-style:normal;font-weight:700;font-size:18px}
+
+.picks{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.pick{display:flex;flex-direction:column;justify-content:space-between;gap:10px;min-height:96px;padding:14px;text-align:start;font:inherit;color:var(--ink);
+  background:linear-gradient(160deg,var(--teal-deep),#2c3733);border:1px solid var(--gold-soft);border-radius:14px;cursor:pointer}
+.pick-name{font-size:14px;font-weight:500;line-height:1.3}
+.pick-price{font-family:var(--fd);font-weight:600;font-size:32px;line-height:1;color:var(--gold);font-variant-numeric:tabular-nums;display:flex;align-items:baseline;gap:6px}
+.pick-num{direction:ltr;unicode-bidi:isolate}
+
+.pick.wide{grid-column:1/-1;flex-direction:row;gap:0;min-height:0;padding:0}
+.pick-part{flex:1;display:flex;flex-direction:column;justify-content:space-between;gap:10px;padding:14px;min-height:96px}
+.pick-part+.pick-part{border-inline-start:1px solid var(--gold-soft)}
+.pick-from{font-family:var(--fb);font-weight:400;font-size:13px;color:var(--muted)}
+.cats{display:flex;flex-direction:column;gap:10px}
+.cat{background:var(--card);border:1px solid var(--gold-soft);border-radius:18px;overflow:hidden;transition:border-color .2s}
+.cat:has(.cat-btn[aria-expanded="true"]){border-color:var(--gold)}
+.cat h2{margin:0}
+.cat-btn{display:flex;align-items:center;gap:12px;width:100%;min-height:72px;padding:14px 16px;border:0;background:none;color:inherit;font:inherit;text-align:start;cursor:pointer}
+.cat-txt{flex:1;min-width:0}
+.cat-name{display:block;font-family:var(--fd);font-weight:600;font-size:26px;line-height:1.1}
+[lang="fa"] .cat-name,[lang="ar"] .cat-name,[lang="ur"] .cat-name{font-family:var(--far);font-weight:700;font-size:19px}
+.cat-head{display:block;margin-top:4px;color:var(--muted);font-size:14px}
+.chev{flex:none;width:30px;height:30px;padding:6px;border:1px solid var(--gold-soft);border-radius:50%;color:var(--gold);transition:transform .22s}
+.cat-btn[aria-expanded="true"] .chev{transform:rotate(180deg);background:var(--gold);color:#13241f}
+.panel{display:grid;grid-template-rows:0fr;transition:grid-template-rows .24s ease}
+.panel.open{grid-template-rows:1fr}
+.panel-in{overflow:hidden;min-height:0}
+.body{margin:0 16px;padding:0 0 16px;border-top:1px solid var(--gold-soft)}
+
+.grp{margin:18px 0 2px;font-size:14px;font-weight:600;color:var(--olive);letter-spacing:.02em}
+.row{padding:8px 0}
+.line{display:flex;align-items:baseline;gap:8px}
+.name{flex:0 1 auto;min-width:0}
+.dots{flex:1 1 12px;min-width:12px;border-bottom:1px dotted rgba(214,178,102,.4);transform:translateY(-4px)}
+.price{flex:none;font-weight:600;font-size:17px;color:var(--gold);font-variant-numeric:tabular-nums;direction:ltr;unicode-bidi:isolate;white-space:nowrap}
+.from{font-weight:400;font-size:12px;color:var(--muted);margin-inline-end:4px}
+.free{color:var(--olive)}
+.note{display:block;margin-top:1px;color:var(--muted);font-size:13px;max-width:88%}
+.pairs{margin-top:12px;display:grid;grid-template-columns:1fr 72px 72px;align-items:baseline}
+.pairs>div{padding:9px 0;border-bottom:1px solid rgba(214,178,102,.14)}
+.pairs .h{font-size:14px;font-weight:600;color:var(--olive)}
+.pairs .num{padding-inline-start:8px;text-align:end;font-weight:600;color:var(--gold);font-variant-numeric:tabular-nums;direction:ltr;unicode-bidi:isolate}
+[dir="rtl"] .pairs .num{text-align:left}
+
+.book{display:flex;align-items:center;justify-content:center;gap:10px;margin:22px 0 0;min-height:52px;padding:0 20px;border-radius:14px;background:var(--gold);color:#13241f;font-weight:600;font-size:16px;text-decoration:none}
+.book svg{flex:none;width:22px;height:22px}
+.book:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.tel{color:var(--ink);text-decoration:none;direction:ltr;unicode-bidi:isolate;display:inline-block}
+.foot{margin:28px 0 0;color:var(--muted);font-size:13px;text-align:center}
+.foot p{margin:0 0 6px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="langbar">
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-l="en" aria-pressed="true" lang="en">English</button>
+      <button type="button" data-l="fa" aria-pressed="false" lang="fa">فارسی</button>
+      <button type="button" data-l="ar" aria-pressed="false" lang="ar">العربية</button>
+      <button type="button" data-l="ru" aria-pressed="false" lang="ru">Русский</button>
+      <button type="button" data-l="ur" aria-pressed="false" lang="ur">اردو</button>
+    </div>
+  </div>
+
+  <header class="hero">
+    <svg class="arch" viewBox="0 0 340 330" fill="none" stroke="#d6b266" aria-hidden="true">
+      <path d="M12 330 V170 C12 70 90 14 170 4 C250 14 328 70 328 170 V330" stroke-width="1.4"/>
+      <path d="M26 330 V172 C26 82 98 30 170 20 C242 30 314 82 314 172 V330" stroke-width=".7" opacity=".55"/>
+      <circle cx="170" cy="4" r="3" fill="#d6b266" stroke="none"/>
+    </svg>
+    <div class="hero-txt">
+      <h1 class="brand"><img class="logo" src="data:image/png;base64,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" alt="Joz" width="83" height="136"></h1>
+      <p class="brand-sub" id="brandSub"></p>
+      <p class="brand-loc" id="brandLoc"></p>
+      <svg class="branch" viewBox="0 0 150 30" fill="none" stroke="#d6b266" stroke-width="1.2" stroke-linecap="round" aria-hidden="true">
+        <path d="M4 15 H62 M88 15 H146" opacity=".5"/>
+        <path d="M75 26 C75 18 75 12 75 6" />
+        <path d="M75 20 C66 20 62 14 62 10 C70 10 75 14 75 20 Z" fill="#b7c76f" stroke="none"/>
+        <path d="M75 15 C84 15 88 9 88 5 C80 5 75 9 75 15 Z" fill="#b7c76f" stroke="none"/>
+        <circle cx="75" cy="5" r="2.2" fill="#d6b266" stroke="none"/>
+      </svg>
+    </div>
+  </header>
+  <p class="draft" id="draft" hidden></p>
+  <a class="book" id="bookBtn" href="https://wa.me/971557941013?text=Hello%20Joz%2C%20I%27d%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5l1.3-4.2A8.5 8.5 0 1 1 8 19.3z"/><path d="M9 8.8c.3 2.6 2.6 5 5.4 5.9l1.3-1.3-2-1-1 .6c-.9-.4-1.7-1.2-2.1-2.1l.6-1-1-2z" fill="currentColor" stroke="none"/></svg>
+    <span id="bookTxt"></span></a>
+
+  <p class="lead" id="leadPicks"></p>
+  <div class="picks" id="picks"></div>
+
+  <p class="lead" id="leadMenu"></p>
+  <div class="cats" id="cats"></div>
+
+  <footer class="foot">
+    <p id="fNote1"></p>
+    <p id="fNote2"></p>
+    <p><a class="tel" href="tel:+971557941013">+971 55 794 1013</a></p>
+  </footer>
+</div>
+
+<script>
+// Prices live here, in one place. Change a number and the menu updates everywhere.
+var SHOW_DRAFT = false;
+var AED = 'AED';
+function i(en, fa, price, o){ o = o || {}; return {en:en, fa:fa, price:price, from:!!o.from, free:!!o.free, note:o.note||null}; }
+function g(en, fa){ return {group:[en, fa]}; }
+
+var CATS = [
+ {id:'nails', name:['Nails','ناخن'],
+  head:['Manicure from 149 · Pedicure from 109','مانیکور از 149 · پدیکور از 109'],
+  pairs:{cols:[['Hands','دست'],['Feet','پا']], rows:[
+    [['Classic','کلاسیک'],149,109],
+    [['Gel','ژل'],169,179],
+    [['Gel + French','ژل با فرنچ'],189,199]]},
+  items:[
+    g('Combos','کمبو'),
+    i('Classic combo (mani + pedi)','کمبو کلاسیک (مانیکور + پدیکور)',249),
+    i('Gel combo (mani + pedi)','کمبو ژل (مانیکور + پدیکور)',329),
+    g('Extras','خدمات اضافه'),
+    i('Gel polish change','تعویض لاک ژل',99),
+    i('Gel polish removal','پاک کردن لاک ژل',49),
+    i('BIAB / builder gel','بی‌آی‌ای‌بی / ژل بیلدر',199),
+    i('Nail art, per nail','نیل‌آرت، هر ناخن',19),
+    i('Paraffin / hot oil','پارافین / روغن داغ',39),
+    g('Nail extensions','کاشت ناخن'),
+    i('Full set','ست کامل',429),
+    i('Overlay','اورلی (روکش)',319),
+    i('Refill','ترمیم (ریفیل)',229),
+    i('Removal','پاک کردن کاشت',109)]},
+ {id:'hair', name:['Hair','مو'],
+  head:['Cut, wash & blow dry 199 · Blow dry from 139','کوتاهی، شستشو و سشوار 199 · سشوار از 139'],
+  items:[
+    g('Cut & blow dry','کوتاهی و سشوار'),
+    i('Haircut + wash + blow dry','کوتاهی مو + شستشو + سشوار',199),
+    i('Blow dry, short hair','سشوار، موی کوتاه',139,{note:['Includes wash','شامل شستشو']}),
+    i('Blow dry, long hair','سشوار، موی بلند',169,{note:['Includes wash','شامل شستشو']}),
+    i('Styling / updo / curls','حالت‌دهی / شینیون / فر',249,{from:true}),
+    g('Colour','رنگ'),
+    i('Roots colour','رنگ ریشه',279,{from:true,note:['Includes wash + blow dry','شامل شستشو و سشوار']}),
+    i('Full colour','رنگ کامل',499,{from:true}),
+    i('Highlights / balayage','مش / بالیاژ',649,{from:true}),
+    g('Treatments','ترمیم و درمان'),
+    i('Hair treatment / mask','ترمیم / ماسک مو',149,{from:true,note:['Up to 249','تا 249']}),
+    i('Keratin','کراتین',699,{from:true}),
+    i('Hair botox','بوتاکس مو',999,{from:true}),
+    g('Hair spa','هیر اسپا'),
+    i('Hair spa, hot oil','هیر اسپا، هات‌اویل',329,{from:true,note:['With neck & shoulder massage, wash and blow dry','با ماساژ گردن و شانه، شستشو و سشوار']}),
+    i('Hair spa, deep conditioning','هیر اسپا، دیپ کاندیشنینگ',379,{from:true,note:['With neck & shoulder massage, wash and blow dry','با ماساژ گردن و شانه، شستشو و سشوار']})]},
+ {id:'braids', name:['Braids','بافت مو'],
+  head:['Simple braid 99 · Kids braid 59','بافت ساده 99 · بافت کودک 59'],
+  items:[
+    i('Simple / French / Dutch braid','بافت ساده / فرانسوی / هلندی',99),
+    i('Fishtail / boho braids','بافت ماهی (فیش‌تیل) / بوهو',129),
+    i('Kids braid (under 12)','بافت کودک (زیر ۱۲ سال)',59),
+    i('Cornrows','بافت چسبیده (کورن‌رو)',249,{from:true}),
+    i('Box braids','باکس بریدز',349,{from:true}),
+    i('Design braids','بافت طرح‌دار',399,{from:true}),
+    i('Braiding hair add-on','موی اضافه برای بافت',49)]},
+ {id:'extensions', name:['Hair extensions','اکستنشن مو'],
+  head:['Tape-in from 249 per 50 g','نصب تیپ از 249 برای هر 50 گرم'],
+  items:[
+    i('Consultation','مشاوره',0,{free:true,note:['Installation price only; extension hair is sold separately','قیمت فقط نصب است؛ موی اکستنشن جدا فروخته می‌شود']}),
+    i('Tape-in install, per 50 g','نصب اکستنشن چسبی (تیپ)، هر ۵۰ گرم',249),
+    i('Keratin bond install, per 50 g','نصب اکستنشن کراتینی، هر ۵۰ گرم',299),
+    i('Beaded weft (2 rows)','ویفت با مهره (۲ ردیف)',349),
+    i('Ponytail / clip-in install','نصب دم‌اسبی / کلیپسی',299),
+    i('Removal (tape / keratin)','برداشتن اکستنشن (تیپ / کراتین)',249),
+    i('Re-tape / maintenance','چسب‌زنی مجدد / نگهداری',199,{from:true})]},
+ {id:'lashbrow', name:['Lashes & brows','مژه و ابرو'],
+  head:['Brow threading 49 · Lash extensions from 299','ابرو (بند) 49 · اکستنشن مژه از 299'],
+  items:[
+    g('Lash extensions','اکستنشن مژه'),
+    i('Classic full set','کلاسیک، ست کامل',299),
+    i('Hybrid full set','هیبرید، ست کامل',349),
+    i('Volume / Russian full set','والیوم / روسی، ست کامل',399),
+    i('Refill within 2 weeks, classic','ریفیل تا ۲ هفته، کلاسیک',149),
+    i('Refill within 2 weeks, volume','ریفیل تا ۲ هفته، والیوم',199),
+    i('Lash removal','پاک کردن اکستنشن مژه',79),
+    g('Lift & lamination','لیفت و لمینیت'),
+    i('Brow lamination','لمینیت ابرو',199),
+    i('Brow lamination + tint','لمینیت ابرو با رنگ',229),
+    i('Lash lift + tint','لیفت و رنگ مژه',249),
+    i('Lash lift + brow lamination','لیفت مژه + لمینیت ابرو',399),
+    g('Threading & tint','بند و رنگ'),
+    i('Eyebrow threading','ابرو (بند)',49),
+    i('Upper lip threading','سبیل (بند)',29),
+    i('Full face threading','صورت کامل (بند، بدون ابرو)',89),
+    i('Brow tint','رنگ ابرو',69),
+    i('Brow henna','حنای ابرو',99),
+    i('Lash tint','رنگ مژه',89)]},
+ {id:'waxing', name:['Waxing','واکس'],
+  head:['Full legs 109 · Brazilian 109','پای کامل 109 · برزیلی 109'],
+  items:[
+    g('Wax','واکس'),
+    i('Upper lip / chin','لب بالا / چانه',29),
+    i('Underarms','زیر بغل',39),
+    i('Half arms','نیم‌دست',49),
+    i('Full arms','دست کامل',79),
+    i('Half legs','نیم‌پا',69),
+    i('Full legs','پای کامل',109),
+    i('Bikini line','خط بیکینی',69,{note:['Outside the swimwear line only','فقط بیرون از خط لباس شنا']}),
+    i('Brazilian','برزیلی',109,{note:['Entire bikini area, front, sides and back, hard wax','کل ناحیه خصوصی (جلو، دو طرف، پشت) با موم سخت']}),
+    i('Full face','صورت کامل',89),
+    i('Full body (without Brazilian)','تمام بدن (بدون برزیلی)',449),
+    g('Bleach','بلیچ'),
+    i('Face bleach','بلیچ صورت',59),
+    i('Neck & back bleach','بلیچ گردن و کمر',99)]},
+ {id:'spa', name:['Spa & body','اسپا و بدن'],
+  head:['Moroccan bath 299 · Massage 60 min 299','حمام مغربی 299 · ماساژ ۶۰ دقیقه 299'],
+  items:[
+    g('Moroccan bath','حمام مغربی'),
+    i('Classic Moroccan bath','حمام مغربی کلاسیک',299),
+    i('Premium Moroccan bath','حمام مغربی ویژه',419,{note:['With mud or herbals','با گل یا گیاهان']}),
+    i('Classic bath + 30 min massage','حمام کلاسیک + ماساژ ۳۰ دقیقه',399,{note:['Back and neck','کمر و گردن']}),
+    i('Classic bath + 60 min massage','حمام کلاسیک + ماساژ ۶۰ دقیقه',529),
+    i('Premium bath + 60 min massage','حمام ویژه + ماساژ ۶۰ دقیقه',629),
+    i('Classic bath + blow dry','حمام کلاسیک + سشوار',399),
+    g('Massage','ماساژ'),
+    i('Relaxing massage, 60 min','ماساژ ریلکسی، ۶۰ دقیقه',299),
+    i('Deep tissue / hot stone, 60 min','دیپ تیشو / سنگ داغ، ۶۰ دقیقه',339),
+    i('Massage, 90 min','ماساژ، ۹۰ دقیقه',429),
+    i('Back, neck & shoulder, 30 min','کمر، گردن و شانه، ۳۰ دقیقه',149),
+    i('Foot reflexology, 30 min','ریفلکسولوژی پا، ۳۰ دقیقه',149),
+    g('Body treatments','مراقبت بدن'),
+    i('Body scrub','اسکراب بدن',199,{note:['Exfoliating scrub, 30 min','اسکراب لایه‌بردار، ۳۰ دقیقه']}),
+    i('Body polish','بادی پالیش',249,{note:['Scrub + moisturising, 45 min','اسکراب + مرطوب‌کننده، ۴۵ دقیقه']}),
+    i('Body mask','ماسک بدن',279,{note:['Mask / wrap, 45 min','ماسک / رپ، ۴۵ دقیقه']})]},
+ {id:'facial', name:['Facials','فشیال'],
+  head:['Express 199 · Hydrafacial 449','فشیال سریع 199 · هیدرافیشیال 449'],
+  items:[
+    i('Express facial, 30 min','فشیال سریع، ۳۰ دقیقه',199),
+    i('Deep cleansing facial, 45 min','پاکسازی عمیق، ۴۵ دقیقه',249),
+    i('Signature facial, 60 min','فشیال سیگنیچر، ۶۰ دقیقه',349),
+    i('Anti-aging / collagen facial, 60 min','ضد پیری / کلاژن، ۶۰ دقیقه',399),
+    i('Hydrafacial, 75 min','هیدرافیشیال، ۷۵ دقیقه',449),
+    i('24K gold facial','فشیال طلا ۲۴ عیار',999,{from:true})]}
+];
+
+var PICKS = [
+  {cat:'hair', name:['Cut, wash & blow dry','کوتاهی، شستشو و سشوار'], price:199},
+  {cat:'hair', name:['Hair colour','رنگ مو'], price:279, from:true},
+  {cat:'nails', name:['Classic mani + pedi','کمبو کلاسیک مانیکور و پدیکور'], price:249},
+  {cat:'waxing', name:['Waxing','واکس'], price:29, from:true},
+  {cat:'spa', wide:true, parts:[
+    {name:['Moroccan bath','حمام مغربی'], price:299},
+    {name:['Massage, 60 min','ماساژ، ۶۰ دقیقه'], price:299}]}
+];
+
+var UI = {
+  en:{sub:'Hair & Body Care Centre', loc:'Murjan Walk, JBR', draft:'Draft prices. Not final.', picks:'Quick picks', menu:'Full menu', n1:'All prices are in AED and include 5% VAT.', n2:'"From" means the starting price.', from:'from', free:'Free', book:'Book on WhatsApp'},
+  fa:{sub:'مرکز مراقبت از مو و بدن', loc:'مورج واک، JBR', draft:'قیمت‌های پیش‌نویس. نهایی نیست.', picks:'انتخاب سریع', menu:'منوی کامل', n1:'همه قیمت‌ها به درهم (AED) و با ۵٪ VAT هستند.', n2:'«از» یعنی قیمت شروع.', from:'از', free:'رایگان', book:'رزرو در واتساپ'},
+  ar:{sub:'مركز العناية بالشعر والجسم', loc:'مرجان ووك، JBR', draft:'أسعار تجريبية. غير نهائية.', picks:'اختيارات سريعة', menu:'القائمة الكاملة', n1:'جميع الأسعار بالدرهم الإماراتي (AED) وتشمل ضريبة القيمة المضافة 5٪.', n2:'«من» تعني السعر الابتدائي.', from:'من', free:'مجاناً', book:'احجز موعدك عبر واتساب'},
+  ru:{sub:'Центр ухода за волосами и телом', loc:'Murjan Walk, JBR', draft:'Предварительные цены. Не окончательные.', picks:'Быстрый выбор', menu:'Полное меню', n1:'Все цены указаны в дирхамах ОАЭ (AED) и включают 5% НДС.', n2:'«От» означает начальную цену.', from:'от', free:'Бесплатно', book:'Записаться в WhatsApp'},
+  ur:{sub:'ہیئر اینڈ باڈی کیئر سینٹر', loc:'مرجان واک، JBR', draft:'ابتدائی قیمتیں۔ حتمی نہیں۔', picks:'فوری انتخاب', menu:'مکمل مینو', n1:'تمام قیمتیں اماراتی درہم (AED) میں ہیں اور 5٪ ویلیو ایڈڈ ٹیکس شامل ہے۔', n2:'«سے» کا مطلب ابتدائی قیمت ہے۔', from:'سے', free:'مفت', after:true, book:'واٹس ایپ پر بکنگ کریں'}
+};
+var RTL = {fa:1, ar:1, ur:1};
+var TR = {"Nails": {"ar": "الأظافر", "ru": "Ногти", "ur": "ناخن"}, "Manicure from 149 · Pedicure from 109": {"ar": "مانيكير من 149 · باديكير من 109", "ru": "Маникюр от 149 · Педикюр от 109", "ur": "مینیکیور 149 سے · پیڈیکیور 109 سے"}, "Hands": {"ar": "اليدان", "ru": "Руки", "ur": "ہاتھ"}, "Feet": {"ar": "القدمان", "ru": "Ноги", "ur": "پاؤں"}, "Classic": {"ar": "كلاسيك", "ru": "Классический", "ur": "کلاسک"}, "Gel": {"ar": "جيل", "ru": "Гель", "ur": "جیل"}, "Gel + French": {"ar": "جيل مع فرنش", "ru": "Гель + френч", "ur": "جیل + فرنچ"}, "Combos": {"ar": "عروض مركّبة (كومبو)", "ru": "Комбо", "ur": "کومبو"}, "Classic combo (mani + pedi)": {"ar": "كومبو كلاسيك (مانيكير + باديكير)", "ru": "Классический комбо (маникюр + педикюр)", "ur": "کلاسک کومبو (مینیکیور + پیڈیکیور)"}, "Gel combo (mani + pedi)": {"ar": "كومبو جيل (مانيكير + باديكير)", "ru": "Гелевый комбо (маникюр + педикюр)", "ur": "جیل کومبو (مینیکیور + پیڈیکیور)"}, "Extras": {"ar": "إضافات", "ru": "Дополнительно", "ur": "اضافی خدمات"}, "Gel polish change": {"ar": "تغيير طلاء الجيل", "ru": "Смена гель-лака", "ur": "جیل پالش تبدیل کرنا"}, "Gel polish removal": {"ar": "إزالة طلاء الجيل", "ru": "Снятие гель-лака", "ur": "جیل پالش اتارنا"}, "BIAB / builder gel": {"ar": "BIAB / جيل البناء", "ru": "BIAB / гель для укрепления", "ur": "BIAB / بلڈر جیل"}, "Nail art, per nail": {"ar": "فن الأظافر، للظفر الواحد", "ru": "Дизайн ногтей, за ноготь", "ur": "نیل آرٹ، فی ناخن"}, "Paraffin / hot oil": {"ar": "بارافين / زيت ساخن", "ru": "Парафин / горячее масло", "ur": "پیرافن / گرم تیل"}, "Nail extensions": {"ar": "تركيب الأظافر", "ru": "Наращивание ногтей", "ur": "مصنوعی ناخن"}, "Full set": {"ar": "طقم كامل", "ru": "Полный набор", "ur": "مکمل سیٹ"}, "Overlay": {"ar": "أوفرلاي (تغطية)", "ru": "Покрытие (оверлей)", "ur": "اوورلے (کوٹنگ)"}, "Refill": {"ar": "تعبئة (ريفيل)", "ru": "Коррекция", "ur": "ریفل"}, "Removal": {"ar": "إزالة", "ru": "Снятие", "ur": "اتارنا"}, "Hair": {"ar": "الشعر", "ru": "Волосы", "ur": "بال"}, "Cut, wash & blow dry 199 · Blow dry from 139": {"ar": "قص وغسل وتجفيف 199 · تجفيف من 139", "ru": "Стрижка, мытьё и укладка 199 · Укладка от 139", "ur": "کٹنگ، دھلائی اور بلو ڈرائی 199 · بلو ڈرائی 139 سے"}, "Cut & blow dry": {"ar": "قص وتجفيف", "ru": "Стрижка и укладка", "ur": "کٹنگ اور بلو ڈرائی"}, "Haircut + wash + blow dry": {"ar": "قص الشعر + غسل + تجفيف", "ru": "Стрижка + мытьё + укладка", "ur": "ہیئر کٹ + دھلائی + بلو ڈرائی"}, "Blow dry, short hair": {"ar": "تجفيف، شعر قصير", "ru": "Укладка, короткие волосы", "ur": "بلو ڈرائی، چھوٹے بال"}, "Includes wash": {"ar": "يشمل الغسل", "ru": "Включает мытьё", "ur": "دھلائی شامل"}, "Blow dry, long hair": {"ar": "تجفيف، شعر طويل", "ru": "Укладка, длинные волосы", "ur": "بلو ڈرائی، لمبے بال"}, "Styling / updo / curls": {"ar": "تصفيف / تسريحة مرفوعة / تجعيد", "ru": "Укладка / причёска / локоны", "ur": "اسٹائلنگ / جوڑا / کرلز"}, "Colour": {"ar": "الصبغة", "ru": "Окрашивание", "ur": "رنگ"}, "Roots colour": {"ar": "صبغ الجذور", "ru": "Окрашивание корней", "ur": "جڑوں کا رنگ"}, "Includes wash + blow dry": {"ar": "يشمل الغسل والتجفيف", "ru": "Включает мытьё и укладку", "ur": "دھلائی اور بلو ڈرائی شامل"}, "Full colour": {"ar": "صبغ كامل", "ru": "Полное окрашивание", "ur": "مکمل رنگ"}, "Highlights / balayage": {"ar": "هايلايت / بالياج", "ru": "Мелирование / балаяж", "ur": "ہائی لائٹس / بالیاژ"}, "Treatments": {"ar": "العلاجات", "ru": "Уход", "ur": "ٹریٹمنٹس"}, "Hair treatment / mask": {"ar": "علاج / ماسك للشعر", "ru": "Уход / маска для волос", "ur": "بالوں کا ٹریٹمنٹ / ماسک"}, "Up to 249": {"ar": "حتى 249", "ru": "До 249", "ur": "249 تک"}, "Keratin": {"ar": "كيراتين", "ru": "Кератин", "ur": "کیراٹن"}, "Hair botox": {"ar": "بوتوكس الشعر", "ru": "Ботокс для волос", "ur": "ہیئر بوٹوکس"}, "Braids": {"ar": "الضفائر", "ru": "Плетение", "ur": "چوٹیاں"}, "Simple braid 99 · Kids braid 59": {"ar": "ضفيرة بسيطة 99 · ضفيرة أطفال 59", "ru": "Простая коса 99 · Детская коса 59", "ur": "سادہ چوٹی 99 · بچوں کی چوٹی 59"}, "Simple / French / Dutch braid": {"ar": "ضفيرة بسيطة / فرنسية / هولندية", "ru": "Простая / французская / голландская коса", "ur": "سادہ / فرنچ / ڈچ چوٹی"}, "Fishtail / boho braids": {"ar": "ضفيرة سمكة / بوهو", "ru": "Колосок / бохо-косы", "ur": "فش ٹیل / بوہو چوٹیاں"}, "Kids braid (under 12)": {"ar": "ضفيرة أطفال (تحت 12 سنة)", "ru": "Детская коса (до 12 лет)", "ur": "بچوں کی چوٹی (12 سال سے کم)"}, "Cornrows": {"ar": "كورن رو (ضفائر لاصقة)", "ru": "Афрокосы (корнроу)", "ur": "کورن رو"}, "Box braids": {"ar": "بوكس برايدز", "ru": "Box braids (косички)", "ur": "باکس بریڈز"}, "Design braids": {"ar": "ضفائر بتصميم", "ru": "Дизайнерское плетение", "ur": "ڈیزائن چوٹیاں"}, "Braiding hair add-on": {"ar": "شعر إضافي للضفائر", "ru": "Канекалон для плетения", "ur": "چوٹی کے لیے اضافی بال"}, "Hair extensions": {"ar": "وصلات الشعر", "ru": "Наращивание волос", "ur": "ہیئر ایکسٹینشنز"}, "Tape-in from 249 per 50 g": {"ar": "تركيب لاصق (تيب) من 249 لكل 50 غ", "ru": "Ленточное наращивание от 249 за 50 г", "ur": "ٹیپ ان 50 گرام کے لیے 249 سے"}, "Consultation": {"ar": "استشارة", "ru": "Консультация", "ur": "مشاورت"}, "Installation price only; extension hair is sold separately": {"ar": "السعر للتركيب فقط؛ شعر الوصلات يُباع بشكل منفصل", "ru": "Цена только за установку; волосы продаются отдельно", "ur": "قیمت صرف لگانے کی ہے؛ ایکسٹینشن کے بال الگ فروخت ہوتے ہیں"}, "Tape-in install, per 50 g": {"ar": "تركيب لاصق (تيب)، لكل 50 غ", "ru": "Ленточное наращивание, за 50 г", "ur": "ٹیپ ان انسٹال، فی 50 گرام"}, "Keratin bond install, per 50 g": {"ar": "تركيب كيراتين، لكل 50 غ", "ru": "Капсульное (кератиновое) наращивание, за 50 г", "ur": "کیراٹن بانڈ انسٹال، فی 50 گرام"}, "Beaded weft (2 rows)": {"ar": "ويفت بالخرز (صفّان)", "ru": "Трессы на бусинах (2 ряда)", "ur": "بیڈڈ ویفٹ (2 قطاریں)"}, "Ponytail / clip-in install": {"ar": "تركيب ذيل حصان / كليب", "ru": "Хвост / клипсы, установка", "ur": "پونی ٹیل / کلپ ان انسٹال"}, "Removal (tape / keratin)": {"ar": "إزالة (لاصق / كيراتين)", "ru": "Снятие (ленты / кератин)", "ur": "ہٹانا (ٹیپ / کیراٹن)"}, "Re-tape / maintenance": {"ar": "إعادة لصق / صيانة", "ru": "Перенос лент / уход", "ur": "دوبارہ ٹیپ / مینٹیننس"}, "Lashes & brows": {"ar": "الرموش والحواجب", "ru": "Ресницы и брови", "ur": "پلکیں اور بھنویں"}, "Brow threading 49 · Lash extensions from 299": {"ar": "خيط الحواجب 49 · وصلات الرموش من 299", "ru": "Брови нитью 49 · Наращивание ресниц от 299", "ur": "بھنویں دھاگے سے 49 · پلکوں کی ایکسٹینشن 299 سے"}, "Lash extensions": {"ar": "وصلات الرموش", "ru": "Наращивание ресниц", "ur": "پلکوں کی ایکسٹینشن"}, "Classic full set": {"ar": "كلاسيك، طقم كامل", "ru": "Классика, полный набор", "ur": "کلاسک، مکمل سیٹ"}, "Hybrid full set": {"ar": "هجين، طقم كامل", "ru": "Гибрид, полный набор", "ur": "ہائبرڈ، مکمل سیٹ"}, "Volume / Russian full set": {"ar": "فوليوم / روسي، طقم كامل", "ru": "Объём / русский объём, полный набор", "ur": "والیوم / رشین، مکمل سیٹ"}, "Refill within 2 weeks, classic": {"ar": "تعبئة خلال أسبوعين، كلاسيك", "ru": "Коррекция в течение 2 недель, классика", "ur": "2 ہفتوں کے اندر ریفل، کلاسک"}, "Refill within 2 weeks, volume": {"ar": "تعبئة خلال أسبوعين، فوليوم", "ru": "Коррекция в течение 2 недель, объём", "ur": "2 ہفتوں کے اندر ریفل، والیوم"}, "Lash removal": {"ar": "إزالة الرموش", "ru": "Снятие ресниц", "ur": "پلکیں اتارنا"}, "Lift & lamination": {"ar": "ليفت ولامينيشن", "ru": "Лифтинг и ламинирование", "ur": "لفٹ اور لیمینیشن"}, "Brow lamination": {"ar": "لامينيشن الحواجب", "ru": "Ламинирование бровей", "ur": "بھنوؤں کی لیمینیشن"}, "Brow lamination + tint": {"ar": "لامينيشن الحواجب مع تلوين", "ru": "Ламинирование бровей + окрашивание", "ur": "بھنوؤں کی لیمینیشن + رنگ"}, "Lash lift + tint": {"ar": "ليفت الرموش مع تلوين", "ru": "Лифтинг ресниц + окрашивание", "ur": "پلکوں کی لفٹ + رنگ"}, "Lash lift + brow lamination": {"ar": "ليفت الرموش + لامينيشن الحواجب", "ru": "Лифтинг ресниц + ламинирование бровей", "ur": "پلکوں کی لفٹ + بھنوؤں کی لیمینیشن"}, "Threading & tint": {"ar": "خيط وتلوين", "ru": "Нить и окрашивание", "ur": "دھاگہ اور رنگ"}, "Eyebrow threading": {"ar": "خيط الحواجب", "ru": "Брови нитью", "ur": "بھنویں دھاگے سے"}, "Upper lip threading": {"ar": "خيط الشفة العليا", "ru": "Верхняя губа нитью", "ur": "اوپری ہونٹ دھاگے سے"}, "Full face threading": {"ar": "خيط الوجه كاملاً", "ru": "Всё лицо нитью", "ur": "پورے چہرے کا دھاگہ"}, "Brow tint": {"ar": "صبغ الحواجب", "ru": "Окрашивание бровей", "ur": "بھنوؤں کا رنگ"}, "Brow henna": {"ar": "حناء الحواجب", "ru": "Хна для бровей", "ur": "بھنوؤں کی مہندی"}, "Lash tint": {"ar": "صبغ الرموش", "ru": "Окрашивание ресниц", "ur": "پلکوں کا رنگ"}, "Waxing": {"ar": "إزالة الشعر بالشمع (واكس)", "ru": "Депиляция воском", "ur": "ویکسنگ"}, "Full legs 109 · Brazilian 109": {"ar": "الساقان كاملتان 109 · برازيلي 109", "ru": "Ноги полностью 109 · Бразильская 109", "ur": "پوری ٹانگیں 109 · برازیلین 109"}, "Upper lip / chin": {"ar": "الشفة العليا / الذقن", "ru": "Верхняя губа / подбородок", "ur": "اوپری ہونٹ / ٹھوڑی"}, "Underarms": {"ar": "الإبطان", "ru": "Подмышки", "ur": "بغلیں"}, "Half arms": {"ar": "نصف الذراعين", "ru": "Руки до локтя", "ur": "آدھے بازو"}, "Full arms": {"ar": "الذراعان كاملتان", "ru": "Руки полностью", "ur": "پورے بازو"}, "Half legs": {"ar": "نصف الساقين", "ru": "Ноги до колена", "ur": "آدھی ٹانگیں"}, "Full legs": {"ar": "الساقان كاملتان", "ru": "Ноги полностью", "ur": "پوری ٹانگیں"}, "Bikini line": {"ar": "خط البكيني", "ru": "Линия бикини", "ur": "بکنی لائن"}, "Outside the swimwear line only": {"ar": "خارج خط ملابس السباحة فقط", "ru": "Только вне линии купальника", "ur": "صرف سوئمنگ کپڑوں کی لائن سے باہر"}, "Brazilian": {"ar": "برازيلي", "ru": "Бразильская", "ur": "برازیلین"}, "Entire bikini area, front, sides and back, hard wax": {"ar": "كامل المنطقة الحساسة: الأمام والجانبان والخلف، بشمع صلب", "ru": "Вся интимная зона: спереди, по бокам и сзади, твёрдый воск", "ur": "پوری بکنی ایریا: آگے، اطراف اور پیچھے، ہارڈ ویکس"}, "Full face": {"ar": "الوجه كاملاً", "ru": "Всё лицо", "ur": "پورا چہرہ"}, "Full body (without Brazilian)": {"ar": "كامل الجسم (بدون البرازيلي)", "ru": "Всё тело (без бразильской)", "ur": "پورا جسم (برازیلین کے بغیر)"}, "Moroccan bath & massage": {"ar": "الحمام المغربي والمساج", "ru": "Марокканская баня и массаж", "ur": "مراکشی حمام اور مساج"}, "Moroccan bath 299 · Massage 60 min 299": {"ar": "الحمام المغربي 299 · مساج 60 دقيقة 299", "ru": "Марокканская баня 299 · Массаж 60 мин 299", "ur": "مراکشی حمام 299 · مساج 60 منٹ 299"}, "Moroccan bath": {"ar": "الحمام المغربي", "ru": "Марокканская баня", "ur": "مراکشی حمام"}, "Classic Moroccan bath": {"ar": "الحمام المغربي الكلاسيكي", "ru": "Классическая марокканская баня", "ur": "کلاسک مراکشی حمام"}, "Premium Moroccan bath": {"ar": "الحمام المغربي المميز", "ru": "Премиум марокканская баня", "ur": "پریمیم مراکشی حمام"}, "With mud or herbals": {"ar": "بالطين أو الأعشاب", "ru": "С глиной или травами", "ur": "مٹی یا جڑی بوٹیوں کے ساتھ"}, "Classic bath + 30 min massage": {"ar": "الحمام الكلاسيكي + مساج 30 دقيقة", "ru": "Классическая баня + массаж 30 мин", "ur": "کلاسک حمام + 30 منٹ مساج"}, "Back and neck": {"ar": "الظهر والرقبة", "ru": "Спина и шея", "ur": "کمر اور گردن"}, "Classic bath + 60 min massage": {"ar": "الحمام الكلاسيكي + مساج 60 دقيقة", "ru": "Классическая баня + массаж 60 мин", "ur": "کلاسک حمام + 60 منٹ مساج"}, "Premium bath + 60 min massage": {"ar": "الحمام المميز + مساج 60 دقيقة", "ru": "Премиум баня + массаж 60 мин", "ur": "پریمیم حمام + 60 منٹ مساج"}, "Classic bath + blow dry": {"ar": "الحمام الكلاسيكي + تجفيف", "ru": "Классическая баня + укладка", "ur": "کلاسک حمام + بلو ڈرائی"}, "Massage": {"ar": "المساج", "ru": "Массаж", "ur": "مساج"}, "Relaxing massage, 60 min": {"ar": "مساج استرخاء، 60 دقيقة", "ru": "Расслабляющий массаж, 60 мин", "ur": "ریلیکسنگ مساج، 60 منٹ"}, "Deep tissue / hot stone, 60 min": {"ar": "مساج الأنسجة العميقة / الأحجار الساخنة، 60 دقيقة", "ru": "Глубокий / стоун-массаж, 60 мин", "ur": "ڈیپ ٹشو / ہاٹ اسٹون، 60 منٹ"}, "Massage, 90 min": {"ar": "مساج، 90 دقيقة", "ru": "Массаж, 90 мин", "ur": "مساج، 90 منٹ"}, "Back, neck & shoulder, 30 min": {"ar": "الظهر والرقبة والكتفان، 30 دقيقة", "ru": "Спина, шея и плечи, 30 мин", "ur": "کمر، گردن اور کندھے، 30 منٹ"}, "Foot reflexology, 30 min": {"ar": "ريفلكسولوجي القدمين، 30 دقيقة", "ru": "Рефлексология стоп, 30 мин", "ur": "پاؤں کی ریفلیکسولوجی، 30 منٹ"}, "Facials": {"ar": "العناية بالوجه (فيشل)", "ru": "Уход за лицом", "ur": "فیشل"}, "Express 199 · Hydrafacial 449": {"ar": "سريع 199 · هيدرافيشال 449", "ru": "Экспресс 199 · Гидрафейшл 449", "ur": "ایکسپریس 199 · ہائیڈرا فیشل 449"}, "Express facial, 30 min": {"ar": "فيشل سريع، 30 دقيقة", "ru": "Экспресс-уход, 30 мин", "ur": "ایکسپریس فیشل، 30 منٹ"}, "Deep cleansing facial, 45 min": {"ar": "تنظيف عميق للبشرة، 45 دقيقة", "ru": "Глубокая чистка лица, 45 мин", "ur": "ڈیپ کلینزنگ فیشل، 45 منٹ"}, "Signature facial, 60 min": {"ar": "فيشل سيغنتشر، 60 دقيقة", "ru": "Фирменный уход, 60 мин", "ur": "سگنیچر فیشل، 60 منٹ"}, "Anti-aging / collagen facial, 60 min": {"ar": "فيشل مكافحة الشيخوخة / كولاجين، 60 دقيقة", "ru": "Антивозрастной / коллагеновый уход, 60 мин", "ur": "اینٹی ایجنگ / کولیجن فیشل، 60 منٹ"}, "Hydrafacial, 75 min": {"ar": "هيدرافيشال، 75 دقيقة", "ru": "Гидрафейшл, 75 мин", "ur": "ہائیڈرا فیشل، 75 منٹ"}, "24K gold facial": {"ar": "فيشل الذهب عيار 24", "ru": "Золотой уход 24K", "ur": "24 قیراط گولڈ فیشل"}, "Cut, wash & blow dry": {"ar": "قص وغسل وتجفيف", "ru": "Стрижка, мытьё и укладка", "ur": "کٹنگ، دھلائی اور بلو ڈرائی"}, "Hair colour": {"ar": "صبغة الشعر", "ru": "Окрашивание волос", "ur": "بالوں کا رنگ"}, "Classic mani + pedi": {"ar": "كلاسيك مانيكير وباديكير", "ru": "Классический маникюр + педикюр", "ur": "کلاسک مینیکیور اور پیڈیکیور"}, "Massage, 60 min": {"ar": "مساج، 60 دقيقة", "ru": "Массаж, 60 мин", "ur": "مساج، 60 منٹ"}, "Hair spa": {"ar": "سبا الشعر", "ru": "Хэйр-спа", "ur": "ہیئر اسپا"}, "Hair spa, hot oil": {"ar": "سبا الشعر، زيت ساخن", "ru": "Хэйр-спа, горячее масло", "ur": "ہیئر اسپا، گرم تیل"}, "Hair spa, deep conditioning": {"ar": "سبا الشعر، ترطيب عميق", "ru": "Хэйр-спа, глубокое питание", "ur": "ہیئر اسپا، ڈیپ کنڈیشننگ"}, "With neck & shoulder massage, wash and blow dry": {"ar": "مع مساج الرقبة والكتفين، والغسل والتجفيف", "ru": "С массажем шеи и плеч, мытьём и укладкой", "ur": "گردن اور کندھوں کے مساج، دھلائی اور بلو ڈرائی کے ساتھ"}, "Wax": {"ar": "شمع (واكس)", "ru": "Воск", "ur": "ویکس"}, "Bleach": {"ar": "تفتيح الشعر (بليتش)", "ru": "Осветление волос (блич)", "ur": "بلیچ"}, "Face bleach": {"ar": "بليتش الوجه", "ru": "Осветление волос на лице", "ur": "چہرے کا بلیچ"}, "Neck & back bleach": {"ar": "بليتش الرقبة والظهر", "ru": "Осветление волос на шее и спине", "ur": "گردن اور کمر کا بلیچ"}, "Spa & body": {"ar": "السبا والجسم", "ru": "Спа и тело", "ur": "اسپا اور باڈی"}, "Body treatments": {"ar": "العناية بالجسم", "ru": "Уход за телом", "ur": "باڈی ٹریٹمنٹس"}, "Body scrub": {"ar": "تقشير الجسم", "ru": "Скраб для тела", "ur": "باڈی اسکرب"}, "Body polish": {"ar": "تلميع الجسم", "ru": "Полировка тела", "ur": "باڈی پالش"}, "Body mask": {"ar": "ماسك الجسم", "ru": "Маска для тела", "ur": "باڈی ماسک"}, "Exfoliating scrub, 30 min": {"ar": "تقشير، 30 دقيقة", "ru": "Отшелушивающий скраб, 30 мин", "ur": "ایکسفولیئٹنگ اسکرب، 30 منٹ"}, "Scrub + moisturising, 45 min": {"ar": "تقشير + ترطيب، 45 دقيقة", "ru": "Скраб + увлажнение, 45 мин", "ur": "اسکرب + موئسچرائزنگ، 45 منٹ"}, "Mask / wrap, 45 min": {"ar": "ماسك / لف، 45 دقيقة", "ru": "Маска / обёртывание, 45 мин", "ur": "ماسک / ریپ، 45 منٹ"}};
+
+var lang = 'en';
+try { var saved = localStorage.getItem('joz-menu-lang'); if (saved && UI[saved]) lang = saved; } catch (e) {}
+var open = {};
+var L = function(pair){ if (lang === 'en') return pair[0]; if (lang === 'fa') return pair[1]; var t = TR[pair[0]]; return (t && t[lang]) ? t[lang] : pair[0]; };
+function el(tag, cls, text){ var n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; }
+
+var CHEV = '<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>';
+
+function priceNode(it){
+  var p = el('span', 'price');
+  if (it.free){ p.className = 'price free'; p.textContent = UI[lang].free; return p; }
+  if (it.from && !UI[lang].after){ p.appendChild(el('span', 'from', UI[lang].from)); }
+  p.appendChild(document.createTextNode(String(it.price)));
+  if (it.from && UI[lang].after){ var f2 = el('span', 'from', UI[lang].from); f2.style.marginInlineStart = '4px'; f2.style.marginInlineEnd = '0'; p.appendChild(f2); }
+  return p;
+}
+
+function render(){
+  var t = UI[lang];
+  document.documentElement.lang = lang;
+  document.documentElement.dir = RTL[lang] ? 'rtl' : 'ltr';
+  document.querySelectorAll('.lang button').forEach(function(b){ b.setAttribute('aria-pressed', b.getAttribute('data-l') === lang); });
+  document.getElementById('brandSub').textContent = t.sub;
+  document.getElementById('brandLoc').textContent = t.loc;
+  document.getElementById('bookTxt').textContent = t.book;
+  var d = document.getElementById('draft'); d.hidden = !SHOW_DRAFT; d.textContent = t.draft;
+  document.getElementById('leadPicks').textContent = t.picks;
+  document.getElementById('leadMenu').textContent = t.menu;
+  document.getElementById('fNote1').textContent = t.n1;
+  document.getElementById('fNote2').textContent = t.n2;
+
+  var picks = document.getElementById('picks'); picks.textContent = '';
+  PICKS.forEach(function(pk){
+    var b = el('button', 'pick' + (pk.wide ? ' wide' : '')); b.type = 'button';
+    if (pk.wide){
+      pk.parts.forEach(function(pt){
+        var part = el('span', 'pick-part');
+        part.appendChild(el('span', 'pick-name', L(pt.name)));
+        var pp = el('span', 'pick-price'); pp.appendChild(el('span', 'pick-num', String(pt.price))); part.appendChild(pp);
+        b.appendChild(part);
+      });
+    } else {
+      b.appendChild(el('span', 'pick-name', L(pk.name)));
+      var pr = el('span', 'pick-price');
+      if (pk.from && !UI[lang].after) pr.appendChild(el('span', 'pick-from', UI[lang].from));
+      pr.appendChild(el('span', 'pick-num', String(pk.price)));
+      if (pk.from && UI[lang].after) pr.appendChild(el('span', 'pick-from', UI[lang].from));
+      b.appendChild(pr);
+    }
+    b.addEventListener('click', function(){ open[pk.cat] = true; render(); var c = document.getElementById('cat-' + pk.cat); if (c) c.scrollIntoView({behavior:'smooth', block:'start'}); });
+    picks.appendChild(b);
+  });
+
+  var cats = document.getElementById('cats'); cats.textContent = '';
+  CATS.forEach(function(c){
+    var sec = el('section', 'cat'); sec.id = 'cat-' + c.id;
+    var h = el('h2');
+    var btn = el('button', 'cat-btn'); btn.type = 'button';
+    btn.setAttribute('aria-expanded', !!open[c.id]); btn.setAttribute('aria-controls', 'panel-' + c.id);
+    var txt = el('span', 'cat-txt');
+    txt.appendChild(el('span', 'cat-name', L(c.name)));
+    txt.appendChild(el('span', 'cat-head', L(c.head)));
+    btn.appendChild(txt); btn.insertAdjacentHTML('beforeend', CHEV);
+    h.appendChild(btn); sec.appendChild(h);
+
+    var panel = el('div', 'panel' + (open[c.id] ? ' open' : '')); panel.id = 'panel-' + c.id;
+    var inner = el('div', 'panel-in'); if (!open[c.id]) inner.setAttribute('inert', '');
+    btn.addEventListener('click', function(){
+      open[c.id] = !open[c.id];
+      btn.setAttribute('aria-expanded', open[c.id]);
+      panel.classList.toggle('open', !!open[c.id]);
+      if (open[c.id]) inner.removeAttribute('inert'); else inner.setAttribute('inert', '');
+    });
+    var body = el('div', 'body');
+    if (c.pairs){
+      var grid = el('div', 'pairs');
+      grid.appendChild(el('div', 'h', ''));
+      c.pairs.cols.forEach(function(col){ grid.appendChild(el('div', 'h num', L(col))); });
+      c.pairs.rows.forEach(function(r){
+        grid.appendChild(el('div', '', L(r[0])));
+        grid.appendChild(el('div', 'num', String(r[1])));
+        grid.appendChild(el('div', 'num', String(r[2])));
+      });
+      body.appendChild(grid);
+    }
+    c.items.forEach(function(it){
+      if (it.group){ body.appendChild(el('div', 'grp', L(it.group))); return; }
+      var row = el('div', 'row');
+      var line = el('div', 'line');
+      line.appendChild(el('span', 'name', L([it.en, it.fa])));
+      line.appendChild(el('span', 'dots'));
+      line.appendChild(priceNode(it));
+      row.appendChild(line);
+      if (it.note){ row.appendChild(el('span', 'note', L(it.note))); }
+      body.appendChild(row);
+    });
+    inner.appendChild(body); panel.appendChild(inner); sec.appendChild(panel); cats.appendChild(sec);
+  });
+}
+
+function setLang(l){ lang = l; try { localStorage.setItem('joz-menu-lang', l); } catch (e) {} render(); }
+document.querySelectorAll('.lang button').forEach(function(b){ b.addEventListener('click', function(){ setLang(b.getAttribute('data-l')); }); });
+render();
+</script>
+</body>
+</html>
